@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: autocad-mcp-server
+Version: 1.0.0
+Summary: MCP Server for AutoCAD — control AutoCAD 2020+ via natural language AI agents
+Author-email: Your Name <your@email.com>
+License: GPL-3.0-only
+Project-URL: Homepage, https://github.com/your-username/autocad-mcp-server
+Project-URL: Repository, https://github.com/your-username/autocad-mcp-server
+Project-URL: Documentation, https://github.com/your-username/autocad-mcp-server#readme
+Keywords: mcp,autocad,cad,model-context-protocol,ai-agent,reasonix
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Win32 (MS Windows)
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+Classifier: Operating System :: Microsoft :: Windows
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Topic :: Scientific/Engineering :: CAD
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: mcp>=1.0.0
+Requires-Dist: pywin32>=311

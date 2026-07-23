@@ -1,0 +1,17 @@
+pyproject.toml
+src/autocad_mcp_server/__init__.py
+src/autocad_mcp_server/cad_connection.py
+src/autocad_mcp_server/server.py
+src/autocad_mcp_server/tools_annotation.py
+src/autocad_mcp_server/tools_block.py
+src/autocad_mcp_server/tools_document.py
+src/autocad_mcp_server/tools_drawing.py
+src/autocad_mcp_server/tools_layer.py
+src/autocad_mcp_server/tools_modify.py
+src/autocad_mcp_server/tools_query.py
+src/autocad_mcp_server.egg-info/PKG-INFO
+src/autocad_mcp_server.egg-info/SOURCES.txt
+src/autocad_mcp_server.egg-info/dependency_links.txt
+src/autocad_mcp_server.egg-info/entry_points.txt
+src/autocad_mcp_server.egg-info/requires.txt
+src/autocad_mcp_server.egg-info/top_level.txt

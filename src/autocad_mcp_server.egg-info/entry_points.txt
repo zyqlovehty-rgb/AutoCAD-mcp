@@ -1,0 +1,2 @@
+[console_scripts]
+autocad-mcp-server = autocad_mcp_server.server:main
